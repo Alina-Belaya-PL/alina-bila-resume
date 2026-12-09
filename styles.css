@@ -1174,3 +1174,18 @@ body .label { display: none !important; }
 /* Experience cards distinguish what Alina owned from the results. */
 #experience .card-section-label { margin: 0 0 6px; color: #8294be; font: 9px/1.35 'DM Mono', monospace; letter-spacing: .08em; text-transform: uppercase; }
 #experience .expanded-outcomes .card-section-label { margin-top: 16px; }
+
+#experience .star-story {
+  margin: 0;
+  color: #294466;
+  font-size: 15px;
+  line-height: 1.55;
+}
+#experience .star-story dt {
+  margin: 16px 0 4px;
+  color: #386a9c;
+  font: 500 12px/1.4 'DM Mono', monospace;
+}
+#experience .star-story dt:first-child { margin-top: 0; }
+#experience .star-story dd { margin: 0; }
+#experience .star-story dd:last-child { color: #12264c; font-weight: 700; }
